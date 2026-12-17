@@ -1,0 +1,36 @@
+{
+  "baseline": "baseline",
+  "candidate": "bounded-24ms-prerender",
+  "context": {
+    "device": "Windows desktop / Core i5-13400F / RTX 4060",
+    "engine": "0.751.0.7511587",
+    "fpsCap": "unknown",
+    "load": "Same foreground policy; OS load not instrumented",
+    "quality": "Enum.SavedQualitySetting.Automatic",
+    "route": "lab-v3",
+    "seconds": 8,
+    "studio": true,
+    "viewport": [
+      3044,
+      1103
+    ],
+    "warmup": 2
+  },
+  "provenance": "Caller-supplied capture timestamps and context; not authenticated telemetry.",
+  "result": {
+    "ab": 3,
+    "ba": 3,
+    "confidenceRequested": 0.95,
+    "interval": {
+      "coverage": 0.96875,
+      "highMs": 11.385900899767876,
+      "lowMs": 10.825399309396747
+    },
+    "medianDeltaP95Ms": 11.115449480712414,
+    "method": "exact-sign-median-v1",
+    "pairs": 6,
+    "reason": "interval entirely above the positive tolerance",
+    "toleranceMs": 0.5,
+    "verdict": "regression"
+  }
+}

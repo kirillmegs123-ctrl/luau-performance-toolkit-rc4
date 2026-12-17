@@ -1,0 +1,182 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Toolkit paired frame metrics</title><style>
+body{font-family:system-ui;max-width:70rem;margin:auto;padding:1rem;background:#101b28;color:#edf5ff} summary{cursor:pointer;background:#253750;padding:.75rem;border-radius:.5rem}section{margin:1rem 0}table{border-collapse:collapse;margin:1rem 0;width:100%}td,th{padding:.35rem;text-align:right;border-bottom:1px solid #536985}td:first-child,th:first-child{text-align:left}.scroll{overflow:auto}caption{text-align:left;font-weight:bold}
+</style><main><h1>Toolkit paired frame metrics</h1>
+<p>Expand each condition group to inspect the paired results. Groups are not pooled. A and B columns are medians across condition runs; the Δ column is the median of the individual B − A changes.</p>
+<p>Positive frame-time Δ is slower; positive FPS Δ is faster. PreRender intervals are not CPU/GPU timings. This report is descriptive, not a significance test.</p>
+<section><details open><summary>whole · lab-v3 · 3305×1103 · Studio · 0.751.0.7511587 · Enum.SavedQualitySetting.Automatic · 10s / 2s warmup · profile: validation · session: a922570b-a473-4d99-8866-f2b1153a6eb7 · Schema 3 · device: not supplied; FPS cap: not supplied · 6 pairs</summary>
+<details><summary>meanFps: paired median Δ +0.004</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>60.000</td>
+<td>60.005</td>
+<td>0.004</td>
+<td>0.001</td>
+<td>0.009</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>59.999</td><td>60.001</td><td>+0.002</td></tr>
+<tr><td>2</td><td>BA</td><td>59.998</td><td>59.999</td><td>+0.001</td></tr>
+<tr><td>3</td><td>AB</td><td>60.009</td><td>60.014</td><td>+0.005</td></tr>
+<tr><td>4</td><td>BA</td><td>60.002</td><td>60.011</td><td>+0.009</td></tr>
+<tr><td>5</td><td>AB</td><td>60.007</td><td>60.009</td><td>+0.002</td></tr>
+<tr><td>6</td><td>BA</td><td>59.994</td><td>60.001</td><td>+0.007</td></tr>
+</tbody></table></div></details>
+<details><summary>p50Ms: paired median Δ -0.017</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>16.670</td>
+<td>16.670</td>
+<td>-0.017</td>
+<td>-0.042</td>
+<td>0.060</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>16.629</td><td>16.689</td><td>+0.060</td></tr>
+<tr><td>2</td><td>BA</td><td>16.713</td><td>16.671</td><td>-0.042</td></tr>
+<tr><td>3</td><td>AB</td><td>16.674</td><td>16.657</td><td>-0.016</td></tr>
+<tr><td>4</td><td>BA</td><td>16.666</td><td>16.671</td><td>+0.005</td></tr>
+<tr><td>5</td><td>AB</td><td>16.697</td><td>16.670</td><td>-0.028</td></tr>
+<tr><td>6</td><td>BA</td><td>16.665</td><td>16.648</td><td>-0.017</td></tr>
+</tbody></table></div></details>
+<details><summary>p95Ms: paired median Δ +0.007</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>17.809</td>
+<td>17.856</td>
+<td>0.007</td>
+<td>-0.127</td>
+<td>0.212</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>17.662</td><td>17.874</td><td>+0.212</td></tr>
+<tr><td>2</td><td>BA</td><td>17.710</td><td>17.879</td><td>+0.169</td></tr>
+<tr><td>3</td><td>AB</td><td>18.002</td><td>17.874</td><td>-0.127</td></tr>
+<tr><td>4</td><td>BA</td><td>17.764</td><td>17.795</td><td>+0.031</td></tr>
+<tr><td>5</td><td>AB</td><td>17.854</td><td>17.838</td><td>-0.016</td></tr>
+<tr><td>6</td><td>BA</td><td>17.867</td><td>17.829</td><td>-0.038</td></tr>
+</tbody></table></div></details>
+<details><summary>p99Ms: paired median Δ +0.117</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>18.210</td>
+<td>18.318</td>
+<td>0.117</td>
+<td>-0.162</td>
+<td>0.197</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>18.104</td><td>18.301</td><td>+0.197</td></tr>
+<tr><td>2</td><td>BA</td><td>18.360</td><td>18.198</td><td>-0.162</td></tr>
+<tr><td>3</td><td>AB</td><td>18.321</td><td>18.434</td><td>+0.113</td></tr>
+<tr><td>4</td><td>BA</td><td>18.206</td><td>18.364</td><td>+0.158</td></tr>
+<tr><td>5</td><td>AB</td><td>18.213</td><td>18.335</td><td>+0.121</td></tr>
+<tr><td>6</td><td>BA</td><td>18.153</td><td>18.221</td><td>+0.068</td></tr>
+</tbody></table></div></details>
+</details></section>
+<section><details open><summary>sampler · lab-v3 · 3305×1103 · Studio · 0.751.0.7511587 · Enum.SavedQualitySetting.Automatic · 10s / 2s warmup · profile: validation · session: a922570b-a473-4d99-8866-f2b1153a6eb7 · Schema 3 · device: not supplied; FPS cap: not supplied · 6 pairs</summary>
+<details><summary>meanFps: paired median Δ +0.002</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>60.000</td>
+<td>60.005</td>
+<td>0.002</td>
+<td>-0.101</td>
+<td>0.013</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>59.994</td><td>60.006</td><td>+0.013</td></tr>
+<tr><td>2</td><td>BA</td><td>60.005</td><td>60.005</td><td>-0.001</td></tr>
+<tr><td>3</td><td>AB</td><td>60.002</td><td>60.012</td><td>+0.010</td></tr>
+<tr><td>4</td><td>BA</td><td>59.998</td><td>59.898</td><td>-0.101</td></tr>
+<tr><td>5</td><td>AB</td><td>59.998</td><td>60.003</td><td>+0.005</td></tr>
+<tr><td>6</td><td>BA</td><td>60.014</td><td>60.006</td><td>-0.008</td></tr>
+</tbody></table></div></details>
+<details><summary>p50Ms: paired median Δ -0.015</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>16.670</td>
+<td>16.657</td>
+<td>-0.015</td>
+<td>-0.041</td>
+<td>0.033</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>16.699</td><td>16.658</td><td>-0.041</td></tr>
+<tr><td>2</td><td>BA</td><td>16.671</td><td>16.654</td><td>-0.017</td></tr>
+<tr><td>3</td><td>AB</td><td>16.669</td><td>16.660</td><td>-0.009</td></tr>
+<tr><td>4</td><td>BA</td><td>16.648</td><td>16.681</td><td>+0.033</td></tr>
+<tr><td>5</td><td>AB</td><td>16.678</td><td>16.656</td><td>-0.022</td></tr>
+<tr><td>6</td><td>BA</td><td>16.662</td><td>16.649</td><td>-0.013</td></tr>
+</tbody></table></div></details>
+<details><summary>p95Ms: paired median Δ +0.018</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>17.836</td>
+<td>17.811</td>
+<td>0.018</td>
+<td>-0.297</td>
+<td>0.195</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>17.847</td><td>17.731</td><td>-0.115</td></tr>
+<tr><td>2</td><td>BA</td><td>17.956</td><td>17.659</td><td>-0.297</td></tr>
+<tr><td>3</td><td>AB</td><td>17.854</td><td>17.870</td><td>+0.015</td></tr>
+<tr><td>4</td><td>BA</td><td>17.826</td><td>18.021</td><td>+0.195</td></tr>
+<tr><td>5</td><td>AB</td><td>17.765</td><td>17.786</td><td>+0.020</td></tr>
+<tr><td>6</td><td>BA</td><td>17.688</td><td>17.836</td><td>+0.148</td></tr>
+</tbody></table></div></details>
+<details><summary>p99Ms: paired median Δ -0.062</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>18.277</td>
+<td>18.156</td>
+<td>-0.062</td>
+<td>-0.273</td>
+<td>0.381</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>18.280</td><td>18.158</td><td>-0.122</td></tr>
+<tr><td>2</td><td>BA</td><td>18.274</td><td>18.002</td><td>-0.273</td></tr>
+<tr><td>3</td><td>AB</td><td>18.297</td><td>18.153</td><td>-0.144</td></tr>
+<tr><td>4</td><td>BA</td><td>18.291</td><td>18.672</td><td>+0.381</td></tr>
+<tr><td>5</td><td>AB</td><td>18.078</td><td>18.076</td><td>-0.002</td></tr>
+<tr><td>6</td><td>BA</td><td>18.109</td><td>18.296</td><td>+0.186</td></tr>
+</tbody></table></div></details>
+</details></section>
+<section><details open><summary>scene · lab-v3 · 3305×1103 · Studio · 0.751.0.7511587 · Enum.SavedQualitySetting.Automatic · 10s / 2s warmup · profile: validation · session: a922570b-a473-4d99-8866-f2b1153a6eb7 · Schema 3 · device: not supplied; FPS cap: not supplied · 6 pairs</summary>
+<details><summary>meanFps: paired median Δ -0.002</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>60.005</td>
+<td>60.002</td>
+<td>-0.002</td>
+<td>-0.012</td>
+<td>0.006</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>60.005</td><td>59.997</td><td>-0.009</td></tr>
+<tr><td>2</td><td>BA</td><td>60.004</td><td>60.011</td><td>+0.006</td></tr>
+<tr><td>3</td><td>AB</td><td>60.007</td><td>60.008</td><td>+0.001</td></tr>
+<tr><td>4</td><td>BA</td><td>60.011</td><td>59.999</td><td>-0.012</td></tr>
+<tr><td>5</td><td>AB</td><td>59.999</td><td>60.005</td><td>+0.006</td></tr>
+<tr><td>6</td><td>BA</td><td>60.002</td><td>59.998</td><td>-0.004</td></tr>
+</tbody></table></div></details>
+<details><summary>p50Ms: paired median Δ -0.010</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>16.663</td>
+<td>16.655</td>
+<td>-0.010</td>
+<td>-0.053</td>
+<td>0.009</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>16.657</td><td>16.655</td><td>-0.002</td></tr>
+<tr><td>2</td><td>BA</td><td>16.662</td><td>16.644</td><td>-0.018</td></tr>
+<tr><td>3</td><td>AB</td><td>16.657</td><td>16.667</td><td>+0.009</td></tr>
+<tr><td>4</td><td>BA</td><td>16.689</td><td>16.656</td><td>-0.033</td></tr>
+<tr><td>5</td><td>AB</td><td>16.664</td><td>16.668</td><td>+0.003</td></tr>
+<tr><td>6</td><td>BA</td><td>16.696</td><td>16.643</td><td>-0.053</td></tr>
+</tbody></table></div></details>
+<details><summary>p95Ms: paired median Δ -0.017</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>17.814</td>
+<td>17.804</td>
+<td>-0.017</td>
+<td>-0.216</td>
+<td>0.237</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>17.852</td><td>17.880</td><td>+0.028</td></tr>
+<tr><td>2</td><td>BA</td><td>17.652</td><td>17.830</td><td>+0.178</td></tr>
+<tr><td>3</td><td>AB</td><td>17.776</td><td>18.012</td><td>+0.237</td></tr>
+<tr><td>4</td><td>BA</td><td>17.993</td><td>17.777</td><td>-0.216</td></tr>
+<tr><td>5</td><td>AB</td><td>17.883</td><td>17.759</td><td>-0.124</td></tr>
+<tr><td>6</td><td>BA</td><td>17.765</td><td>17.703</td><td>-0.062</td></tr>
+</tbody></table></div></details>
+<details><summary>p99Ms: paired median Δ +0.105</summary><div class='scroll'><table><caption>Condition summaries</caption><thead><tr><th>A</th><th>B</th><th>Median Δ</th><th>Min Δ</th><th>Max Δ</th></tr></thead><tbody><tr>
+<td>18.204</td>
+<td>18.282</td>
+<td>0.105</td>
+<td>-0.050</td>
+<td>0.255</td>
+</tr></tbody></table><table><caption>Individual pairs</caption><thead><tr><th>Pair</th><th>Order</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody>
+<tr><td>1</td><td>AB</td><td>18.250</td><td>18.372</td><td>+0.122</td></tr>
+<tr><td>2</td><td>BA</td><td>17.999</td><td>18.161</td><td>+0.162</td></tr>
+<tr><td>3</td><td>AB</td><td>18.148</td><td>18.403</td><td>+0.255</td></tr>
+<tr><td>4</td><td>BA</td><td>18.245</td><td>18.333</td><td>+0.088</td></tr>
+<tr><td>5</td><td>AB</td><td>18.280</td><td>18.230</td><td>-0.050</td></tr>
+<tr><td>6</td><td>BA</td><td>18.163</td><td>18.133</td><td>-0.030</td></tr>
+</tbody></table></div></details>
+</details></section></main></html>

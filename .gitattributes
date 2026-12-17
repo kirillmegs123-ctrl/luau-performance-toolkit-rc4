@@ -1,0 +1,3 @@
+# Preserve release source bytes across checkouts.
+* -text
+*.rbxl binary

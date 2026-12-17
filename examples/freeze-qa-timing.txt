@@ -1,0 +1,12 @@
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464112.671,"started":1797464104.589},"B":{"ended":1797464122.751,"started":1797464114.692}},"index":1,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"control"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464142.904,"started":1797464134.872},"B":{"ended":1797464132.861,"started":1797464124.773}},"index":2,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"control"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464153.003,"started":1797464144.921},"B":{"ended":1797464163.068,"started":1797464155.013}},"index":3,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"control"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464183.253,"started":1797464175.203},"B":{"ended":1797464173.186,"started":1797464165.082}},"index":4,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"control"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464193.352,"started":1797464185.27},"B":{"ended":1797464203.43,"started":1797464195.368}},"index":5,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"control"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464223.618,"started":1797464215.519},"B":{"ended":1797464213.505,"started":1797464205.448}},"index":6,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"control"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464233.717,"started":1797464225.636},"B":{"ended":1797464243.817,"started":1797464235.735}},"index":1,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"map-revision"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464264.016,"started":1797464255.934},"B":{"ended":1797464253.916,"started":1797464245.834}},"index":2,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"map-revision"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464274.115,"started":1797464266.033},"B":{"ended":1797464284.215,"started":1797464276.133}},"index":3,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"map-revision"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464304.398,"started":1797464296.315},"B":{"ended":1797464294.298,"started":1797464286.217}},"index":4,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"map-revision"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464314.481,"started":1797464306.399},"B":{"ended":1797464324.58,"started":1797464316.498}},"index":5,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"map-revision"}
+[LPT_QA_TIME] {"timing":{"A":{"ended":1797464344.779,"started":1797464336.698},"B":{"ended":1797464334.681,"started":1797464326.598}},"index":6,"session":"4cf4f434-1a9f-4ed0-9d20-2077974915c3","run":"map-revision"}

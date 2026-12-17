@@ -1,0 +1,436 @@
+{
+  "schema": "lpt/version-study/1",
+  "context": {
+    "engine": "0.751.0.7511587",
+    "viewport": [
+      3044,
+      1103
+    ],
+    "quality": "Enum.SavedQualitySetting.Automatic",
+    "route": "lab-v3",
+    "studio": true,
+    "seconds": 8,
+    "warmup": 2,
+    "device": "Windows desktop / Core i5-13400F / RTX 4060",
+    "load": "Same foreground policy; OS load not instrumented",
+    "fpsCap": "unknown"
+  },
+  "baseline": "layout-medium",
+  "candidate": "layout-heavy",
+  "pairs": [
+    {
+      "order": "AB",
+      "A": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:1:A",
+        "build": "layout-medium",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.016442887485027,
+          "meanFps": 60.00167490133552,
+          "p50Ms": 16.643399372696877,
+          "p95Ms": 17.634499818086624,
+          "p99Ms": 18.312299624085426,
+          "maxMs": 18.921200186014175,
+          "low1Fps": 53.73518634118281,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464233.717,
+        "started": 1797464225.636
+      },
+      "B": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:1:B",
+        "build": "layout-heavy",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.015859290026128,
+          "meanFps": 60.006043344410074,
+          "p50Ms": 16.703400760889057,
+          "p95Ms": 17.76699908077717,
+          "p99Ms": 18.27719993889332,
+          "maxMs": 18.550600856542587,
+          "low1Fps": 54.12919137051871,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464243.817,
+        "started": 1797464235.735
+      }
+    },
+    {
+      "order": "BA",
+      "A": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:2:A",
+        "build": "layout-medium",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 480,
+          "seconds": 8.000428784638643,
+          "meanFps": 59.996784287566186,
+          "p50Ms": 16.669299453496933,
+          "p95Ms": 17.625700682401657,
+          "p99Ms": 18.125800415873528,
+          "maxMs": 18.77599954605103,
+          "low1Fps": 54.13352824207123,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464264.016,
+        "started": 1797464255.934
+      },
+      "B": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:2:B",
+        "build": "layout-heavy",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.016166004352272,
+          "meanFps": 60.00374739480787,
+          "p50Ms": 16.67819917201996,
+          "p95Ms": 17.73599907755852,
+          "p99Ms": 18.2086993008852,
+          "maxMs": 34.55070033669472,
+          "low1Fps": 46.28146926807731,
+          "over33Ms": 1,
+          "over50Ms": 0
+        },
+        "ended": 1797464253.916,
+        "started": 1797464245.834
+      }
+    },
+    {
+      "order": "AB",
+      "A": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:3:A",
+        "build": "layout-medium",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.015947489067912,
+          "meanFps": 60.00538310112237,
+          "p50Ms": 16.65389910340309,
+          "p95Ms": 17.834799364209175,
+          "p99Ms": 18.42469908297062,
+          "maxMs": 18.91219988465309,
+          "low1Fps": 53.59550826738286,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464274.115,
+        "started": 1797464266.033
+      },
+      "B": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:3:B",
+        "build": "layout-heavy",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 480,
+          "seconds": 8.000103818252683,
+          "meanFps": 59.99922137320934,
+          "p50Ms": 16.67140051722527,
+          "p95Ms": 18.088800832629204,
+          "p99Ms": 18.376700580120087,
+          "maxMs": 18.818100914359096,
+          "low1Fps": 54.007635155871725,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464284.215,
+        "started": 1797464276.133
+      }
+    },
+    {
+      "order": "BA",
+      "A": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:4:A",
+        "build": "layout-medium",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.016414096578956,
+          "meanFps": 60.00189039701294,
+          "p50Ms": 16.67019911110401,
+          "p95Ms": 17.712999135255817,
+          "p99Ms": 18.089400604367256,
+          "maxMs": 18.38660053908825,
+          "low1Fps": 55.06856546338324,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464304.398,
+        "started": 1797464296.315
+      },
+      "B": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:4:B",
+        "build": "layout-heavy",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.01463789306581,
+          "meanFps": 60.01518801194458,
+          "p50Ms": 16.67729951441288,
+          "p95Ms": 17.765000462532043,
+          "p99Ms": 18.25309917330742,
+          "maxMs": 18.51320080459118,
+          "low1Fps": 54.55888655711846,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464294.298,
+        "started": 1797464286.217
+      }
+    },
+    {
+      "order": "AB",
+      "A": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:5:A",
+        "build": "layout-medium",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.016682206653059,
+          "meanFps": 59.999883692634995,
+          "p50Ms": 16.653500497341156,
+          "p95Ms": 17.78939925134182,
+          "p99Ms": 18.213899806141857,
+          "maxMs": 18.65769922733307,
+          "low1Fps": 54.402348249706954,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464314.481,
+        "started": 1797464306.399
+      },
+      "B": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:5:B",
+        "build": "layout-heavy",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.016404898837209,
+          "meanFps": 60.001959241076975,
+          "p50Ms": 16.68770052492619,
+          "p95Ms": 17.750799655914307,
+          "p99Ms": 18.142899498343468,
+          "maxMs": 18.897799775004387,
+          "low1Fps": 54.21840992994953,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464324.58,
+        "started": 1797464316.498
+      }
+    },
+    {
+      "order": "BA",
+      "A": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:6:A",
+        "build": "layout-medium",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.016746702603996,
+          "meanFps": 59.99940098441202,
+          "p50Ms": 16.65790006518364,
+          "p95Ms": 17.68000051379204,
+          "p99Ms": 18.45169998705387,
+          "maxMs": 18.643399700522423,
+          "low1Fps": 53.91289024518268,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464344.779,
+        "started": 1797464336.698
+      },
+      "B": {
+        "id": "4cf4f434-1a9f-4ed0-9d20-2077974915c3:6:B",
+        "build": "layout-heavy",
+        "context": {
+          "engine": "0.751.0.7511587",
+          "viewport": [
+            3044,
+            1103
+          ],
+          "quality": "Enum.SavedQualitySetting.Automatic",
+          "route": "lab-v3",
+          "studio": true,
+          "seconds": 8,
+          "warmup": 2,
+          "device": "Windows desktop / Core i5-13400F / RTX 4060",
+          "load": "Same foreground policy; OS load not instrumented",
+          "fpsCap": "unknown"
+        },
+        "stats": {
+          "frames": 481,
+          "seconds": 8.016252477653325,
+          "meanFps": 60.00310011952216,
+          "p50Ms": 16.69839955866337,
+          "p95Ms": 17.93400011956692,
+          "p99Ms": 18.297899514436725,
+          "maxMs": 18.48779991269112,
+          "low1Fps": 54.39595535597876,
+          "over33Ms": 0,
+          "over50Ms": 0
+        },
+        "ended": 1797464334.681,
+        "started": 1797464326.598
+      }
+    }
+  ]
+}

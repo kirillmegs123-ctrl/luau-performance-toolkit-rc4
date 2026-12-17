@@ -1,0 +1,95 @@
+{
+  "viewport": [
+    3044,
+    1103
+  ],
+  "seconds": 10,
+  "schema": "lpt/manual-probes/1",
+  "warmup": 2,
+  "runs": [
+    {
+      "report": {
+        "A": {
+          "profile": "Enum.SavedQualitySetting.QualityLevel5",
+          "stats": {
+            "maxMs": 10.934599675238132,
+            "seconds": 10.001142304390669,
+            "over50Ms": 0,
+            "frames": 1200,
+            "meanFps": 119.98629391296431,
+            "p95Ms": 9.584399871528149,
+            "over33Ms": 0,
+            "p50Ms": 8.335599675774574,
+            "p99Ms": 10.202099569141865,
+            "low1Fps": 95.73752551719834
+          },
+          "route": true,
+          "viewport": [
+            3044,
+            1103
+          ],
+          "studio": true,
+          "memoryMb": 1623.10546875
+        },
+        "schema": 1
+      },
+      "fpsMenu": 120
+    },
+    {
+      "report": {
+        "A": {
+          "profile": "Enum.SavedQualitySetting.QualityLevel5",
+          "stats": {
+            "maxMs": 18.388299271464348,
+            "seconds": 10.000673586502671,
+            "over50Ms": 0,
+            "frames": 600,
+            "meanFps": 59.9959587531969,
+            "p95Ms": 17.75830052793026,
+            "over33Ms": 0,
+            "p50Ms": 16.71390049159527,
+            "p99Ms": 18.088199198246002,
+            "low1Fps": 54.75017070200664
+          },
+          "route": true,
+          "viewport": [
+            3044,
+            1103
+          ],
+          "studio": true,
+          "memoryMb": 1659.37890625
+        },
+        "schema": 1
+      },
+      "fpsMenu": 60
+    },
+    {
+      "report": {
+        "A": {
+          "profile": "Enum.SavedQualitySetting.Automatic",
+          "stats": {
+            "maxMs": 18.793299794197083,
+            "seconds": 10.015882180072367,
+            "over50Ms": 0,
+            "frames": 601,
+            "meanFps": 60.004699455805465,
+            "p95Ms": 17.82209984958172,
+            "over33Ms": 0,
+            "p50Ms": 16.64469949901104,
+            "p99Ms": 18.38340051472187,
+            "low1Fps": 54.007052898781524
+          },
+          "route": true,
+          "viewport": [
+            3044,
+            1103
+          ],
+          "studio": true,
+          "memoryMb": 1681.76171875
+        },
+        "schema": 1
+      },
+      "fpsMenu": 60
+    }
+  ]
+}

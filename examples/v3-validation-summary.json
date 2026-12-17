@@ -1,0 +1,827 @@
+{
+  "complete": {
+    "profile": "validation",
+    "pairs": 18,
+    "expected": 6,
+    "suites": [
+      "whole",
+      "sampler",
+      "scene"
+    ],
+    "schema": 3,
+    "session": "8b6327c5-a246-4be5-861a-a30c34739ef8"
+  },
+  "schema": 3,
+  "rows": [
+    {
+      "seconds": 10,
+      "index": 1,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "whole",
+      "pair": {
+        "A": {
+          "maxMs": 96.58510237932205,
+          "seconds": 10.000237122410908,
+          "over50Ms": 1,
+          "frames": 597,
+          "meanFps": 59.69858441277362,
+          "p95Ms": 17.920300364494324,
+          "over33Ms": 1,
+          "p50Ms": 16.66709966957569,
+          "p99Ms": 18.646400421857834,
+          "low1Fps": 31.44637541655599
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.693700432777405,
+          "seconds": 10.00072511099279,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.99564964949196,
+          "p95Ms": 17.824800685048103,
+          "over33Ms": 0,
+          "p50Ms": 16.676699742674828,
+          "p99Ms": 18.14970001578331,
+          "low1Fps": 54.549222570498834
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 2,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "whole",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 18.799100071191788,
+          "seconds": 10.015572984702885,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00655188853669,
+          "p95Ms": 17.79959909617901,
+          "over33Ms": 0,
+          "p50Ms": 16.689099371433258,
+          "p99Ms": 18.247200176119804,
+          "low1Fps": 54.195464789469284
+        },
+        "B": {
+          "maxMs": 18.749499693512917,
+          "seconds": 10.01472339220345,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.011642505062476,
+          "p95Ms": 17.912400886416435,
+          "over33Ms": 0,
+          "p50Ms": 16.673600301146507,
+          "p99Ms": 18.232999369502068,
+          "low1Fps": 54.336815913888046
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 3,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "whole",
+      "pair": {
+        "A": {
+          "maxMs": 18.715500831604004,
+          "seconds": 10.017149087972939,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 59.997110427515636,
+          "p95Ms": 17.765700817108154,
+          "over33Ms": 0,
+          "p50Ms": 16.683699563145638,
+          "p99Ms": 18.20549927651882,
+          "low1Fps": 54.39411129806336
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.746500834822655,
+          "seconds": 10.016093180514872,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.0034353882784,
+          "p95Ms": 17.698999494314194,
+          "over33Ms": 0,
+          "p50Ms": 16.651200130581856,
+          "p99Ms": 18.163299188017845,
+          "low1Fps": 54.44437196970804
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 4,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "whole",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 19.062800332903862,
+          "seconds": 10.015960295684636,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00423147233722,
+          "p95Ms": 17.805200070142746,
+          "over33Ms": 0,
+          "p50Ms": 16.646699979901314,
+          "p99Ms": 18.342500552535057,
+          "low1Fps": 53.740573819064736
+        },
+        "B": {
+          "maxMs": 18.54510046541691,
+          "seconds": 10.00027748849243,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.99833511524406,
+          "p95Ms": 17.717299982905388,
+          "over33Ms": 0,
+          "p50Ms": 16.667800024151802,
+          "p99Ms": 18.167300149798393,
+          "low1Fps": 54.44947459343238
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 5,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "whole",
+      "pair": {
+        "A": {
+          "maxMs": 18.57840083539486,
+          "seconds": 10.016362389549613,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00182268036171,
+          "p95Ms": 17.81640015542507,
+          "over33Ms": 0,
+          "p50Ms": 16.65950007736683,
+          "p99Ms": 18.152400851249695,
+          "low1Fps": 54.77239685411045
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.737200647592545,
+          "seconds": 10.014227198436856,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.01461601488445,
+          "p95Ms": 17.776699736714363,
+          "over33Ms": 0,
+          "p50Ms": 16.672799363732338,
+          "p99Ms": 18.206100910902023,
+          "low1Fps": 54.16652764809621
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 6,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "whole",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 18.348900601267815,
+          "seconds": 10.01584691554308,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00491072475747,
+          "p95Ms": 17.712000757455826,
+          "over33Ms": 0,
+          "p50Ms": 16.673099249601364,
+          "p99Ms": 18.045999109745026,
+          "low1Fps": 55.12622752090628
+        },
+        "B": {
+          "maxMs": 18.850799649953842,
+          "seconds": 10.015882105566561,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.004699902166394,
+          "p95Ms": 17.80400052666664,
+          "over33Ms": 0,
+          "p50Ms": 16.673799604177475,
+          "p99Ms": 18.312400206923485,
+          "low1Fps": 53.97049334458058
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 1,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "sampler",
+      "pair": {
+        "A": {
+          "maxMs": 20.190399140119553,
+          "seconds": 10.000083385035396,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.99949969395943,
+          "p95Ms": 17.707500606775284,
+          "over33Ms": 0,
+          "p50Ms": 16.658900305628777,
+          "p99Ms": 18.231399357318878,
+          "low1Fps": 53.47460184836524
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.960099667310715,
+          "seconds": 10.016156802885234,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.0030542480003,
+          "p95Ms": 17.8350992500782,
+          "over33Ms": 0,
+          "p50Ms": 16.68420061469078,
+          "p99Ms": 18.358200788497925,
+          "low1Fps": 53.76071496312157
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 2,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "sampler",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 18.771899864077568,
+          "seconds": 10.0160445086658,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.003726968267735,
+          "p95Ms": 17.922699451446533,
+          "over33Ms": 0,
+          "p50Ms": 16.707200556993484,
+          "p99Ms": 18.29499937593937,
+          "low1Fps": 54.18350889776946
+        },
+        "B": {
+          "maxMs": 18.842900171875954,
+          "seconds": 10.016159983351827,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.003035195018946,
+          "p95Ms": 17.786899581551552,
+          "over33Ms": 0,
+          "p50Ms": 16.699200496077538,
+          "p99Ms": 18.19079928100109,
+          "low1Fps": 54.118746185197864
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 3,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "sampler",
+      "pair": {
+        "A": {
+          "maxMs": 19.684599712491035,
+          "seconds": 10.015751802362502,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.005480552966276,
+          "p95Ms": 17.94080063700676,
+          "over33Ms": 0,
+          "p50Ms": 16.685200855135918,
+          "p99Ms": 18.350200727581978,
+          "low1Fps": 53.56501958123263
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.871799111366272,
+          "seconds": 10.015965883620083,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00419799580825,
+          "p95Ms": 17.795100808143616,
+          "over33Ms": 0,
+          "p50Ms": 16.685599461197853,
+          "p99Ms": 18.216600641608238,
+          "low1Fps": 53.99118265284518
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 4,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "sampler",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 18.521100282669067,
+          "seconds": 10.016751197166741,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 59.99949366517101,
+          "p95Ms": 17.782600596547127,
+          "over33Ms": 0,
+          "p50Ms": 16.674799844622612,
+          "p99Ms": 18.111800774931908,
+          "low1Fps": 54.90842077204461
+        },
+        "B": {
+          "maxMs": 18.571900203824043,
+          "seconds": 10.014673291705549,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.011942725856684,
+          "p95Ms": 17.74049922823906,
+          "over33Ms": 0,
+          "p50Ms": 16.657300293445587,
+          "p99Ms": 18.202099949121475,
+          "low1Fps": 54.55660739422826
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 5,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "sampler",
+      "pair": {
+        "A": {
+          "maxMs": 18.917899578809738,
+          "seconds": 10.016642292961478,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00014599925489,
+          "p95Ms": 17.846399918198586,
+          "over33Ms": 0,
+          "p50Ms": 16.673000529408455,
+          "p99Ms": 18.348699435591698,
+          "low1Fps": 54.02481032250503
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.77240091562271,
+          "seconds": 10.015857303515077,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00484849051098,
+          "p95Ms": 17.80729927122593,
+          "over33Ms": 0,
+          "p50Ms": 16.690300777554512,
+          "p99Ms": 18.22889968752861,
+          "low1Fps": 54.149515686934265
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 6,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "sampler",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 18.761299550533295,
+          "seconds": 10.000364893116057,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.997810721188934,
+          "p95Ms": 17.912400886416435,
+          "over33Ms": 0,
+          "p50Ms": 16.66090078651905,
+          "p99Ms": 18.358200788497925,
+          "low1Fps": 54.124611102151654
+        },
+        "B": {
+          "maxMs": 18.58069933950901,
+          "seconds": 10.01643181219697,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00140681516592,
+          "p95Ms": 17.78540015220642,
+          "over33Ms": 0,
+          "p50Ms": 16.678299754858017,
+          "p99Ms": 18.15669983625412,
+          "low1Fps": 54.58664320885932
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 1,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "scene",
+      "pair": {
+        "A": {
+          "maxMs": 31.636398285627365,
+          "seconds": 10.00040080724284,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.99759525292696,
+          "p95Ms": 17.64420047402382,
+          "over33Ms": 0,
+          "p50Ms": 16.688700765371323,
+          "p99Ms": 18.081599846482277,
+          "low1Fps": 48.90174864420624
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.328700214624405,
+          "seconds": 10.000829096883535,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.99502583110558,
+          "p95Ms": 17.626499757170677,
+          "over33Ms": 0,
+          "p50Ms": 16.66649989783764,
+          "p99Ms": 18.08439940214157,
+          "low1Fps": 54.93650293005441
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 2,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "scene",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 18.634099513292313,
+          "seconds": 10.000524488277733,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.99685323537771,
+          "p95Ms": 17.858900129795074,
+          "over33Ms": 0,
+          "p50Ms": 16.67880080640316,
+          "p99Ms": 18.230900168418884,
+          "low1Fps": 54.48096973059093
+        },
+        "B": {
+          "maxMs": 18.47969926893711,
+          "seconds": 10.000000913627446,
+          "over50Ms": 0,
+          "frames": 600,
+          "meanFps": 59.99999451823582,
+          "p95Ms": 17.811400815844536,
+          "over33Ms": 0,
+          "p50Ms": 16.677100211381912,
+          "p99Ms": 18.07519979774952,
+          "low1Fps": 54.70454560237063
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 3,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "scene",
+      "pair": {
+        "A": {
+          "maxMs": 18.893100321292877,
+          "seconds": 10.015511697158217,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00691908437655,
+          "p95Ms": 17.880499362945557,
+          "over33Ms": 0,
+          "p50Ms": 16.663899645209312,
+          "p99Ms": 18.44259910285473,
+          "low1Fps": 53.55973380440367
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.741300329566002,
+          "seconds": 10.016055706888437,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00365988246936,
+          "p95Ms": 17.774799838662148,
+          "over33Ms": 0,
+          "p50Ms": 16.685500741004944,
+          "p99Ms": 18.08680035173893,
+          "low1Fps": 54.87721172271008
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 4,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "scene",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 18.790999427437782,
+          "seconds": 10.015211610123515,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00871707917792,
+          "p95Ms": 17.810899764299393,
+          "over33Ms": 0,
+          "p50Ms": 16.65019989013672,
+          "p99Ms": 18.138699233531952,
+          "low1Fps": 54.51730407095134
+        },
+        "B": {
+          "maxMs": 18.584199249744415,
+          "seconds": 10.01490009855479,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.01058363894492,
+          "p95Ms": 17.852699384093285,
+          "over33Ms": 0,
+          "p50Ms": 16.696399077773094,
+          "p99Ms": 18.297400325536728,
+          "low1Fps": 54.32572502130582
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 5,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "scene",
+      "pair": {
+        "A": {
+          "maxMs": 18.315400928258896,
+          "seconds": 10.015666581690311,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.005991123815065,
+          "p95Ms": 17.797699198126793,
+          "over33Ms": 0,
+          "p50Ms": 16.674699261784554,
+          "p99Ms": 18.097499385476112,
+          "low1Fps": 54.95691709019917
+        },
+        "order": "AB",
+        "B": {
+          "maxMs": 18.57060007750988,
+          "seconds": 10.015556219033897,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00665233727504,
+          "p95Ms": 17.847800627350807,
+          "over33Ms": 0,
+          "p50Ms": 16.700999811291695,
+          "p99Ms": 18.281100317835808,
+          "low1Fps": 54.29306933227724
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    },
+    {
+      "seconds": 10,
+      "index": 6,
+      "route": "lab-v3",
+      "studio": true,
+      "run": "scene",
+      "pair": {
+        "order": "BA",
+        "A": {
+          "maxMs": 20.114000886678696,
+          "seconds": 10.014670816250145,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.01195755978289,
+          "p95Ms": 17.886800691485405,
+          "over33Ms": 0,
+          "p50Ms": 16.690300777554512,
+          "p99Ms": 18.201300874352455,
+          "low1Fps": 53.843005159225356
+        },
+        "B": {
+          "maxMs": 18.569400534033775,
+          "seconds": 10.015605707652867,
+          "over50Ms": 0,
+          "frames": 601,
+          "meanFps": 60.00635583535196,
+          "p95Ms": 17.838099971413612,
+          "over33Ms": 0,
+          "p50Ms": 16.68649911880493,
+          "p99Ms": 18.27389933168888,
+          "low1Fps": 54.303346521907116
+        }
+      },
+      "profile": "validation",
+      "session": "8b6327c5-a246-4be5-861a-a30c34739ef8",
+      "engine": "0.751.0.7511587",
+      "warmup": 2,
+      "viewport": [
+        3044,
+        1103
+      ],
+      "expected": 6,
+      "schema": 3,
+      "quality": "Enum.SavedQualitySetting.Automatic"
+    }
+  ]
+}

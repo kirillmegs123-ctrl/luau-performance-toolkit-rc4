@@ -1,0 +1,48 @@
+name: Saved benchmark and Toolkit checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install Lune 0.11.0 from the verified upstream release asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/lune-0.11.0-linux-x86_64.zip"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' https://github.com/lune-org/lune/releases/download/v0.11.0/lune-0.11.0-linux-x86_64.zip --output "$archive"
+          echo "5a0ea32c3e13e5e3b1dc415c2056bcfe44258b3a811dcd473c50e3b437d10f72  $archive" | sha256sum --check
+          unzip -q "$archive" -d "$RUNNER_TEMP/lune-bin"
+          chmod +x "$RUNNER_TEMP/lune-bin/lune"
+          echo "$RUNNER_TEMP/lune-bin" >> "$GITHUB_PATH"
+      - name: Unit tests and place inventory
+        shell: bash
+        run: |
+          set -euo pipefail
+          for spec in metrics compare client_smoke gate regression guard_sensitivity capture_v3 version_study verify_place; do lune run "tests/$spec"; done
+          python3 -B -m unittest discover -s tests -p test_report.py -v
+      - name: Validate committed datasets; replay v3 frame intervals
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          legacy=(examples/studio-pairs*.json)
+          runs=(examples/v3-survey.json examples/v3-final-validation.json)
+          lune run tools/v3 verify examples/freeze-qa-raw.json
+          lune run tools/v3 describe examples/v3-validation-summary.json > /dev/null
+          lune run tools/v3 rows examples/v3-validation-summary.json "$RUNNER_TEMP/validation-rows.json"
+          python3 tools/report.py "$RUNNER_TEMP/validation-rows.json" --check
+          for dataset in "${legacy[@]}"; do python3 tools/report.py "$dataset" --check; done
+          for dataset in "${runs[@]}"; do
+            lune run tools/v3 verify "$dataset"
+            rendered="$RUNNER_TEMP/$(basename "$dataset" .json)-rows.json"
+            lune run tools/v3 rows "$dataset" "$rendered"
+            python3 tools/report.py "$rendered" --check
+          done

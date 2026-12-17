@@ -1,0 +1,43 @@
+{
+  "name": "Luau Performance Toolkit — Frame Time Lab",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "LPT": {
+        "$path": "src/shared"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "FrameTimeLab": {
+          "$path": "src/client/Main.client.luau"
+        },
+        "PairedLab": {
+          "$path": "src/client/PairedLab.client.luau"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "DemoScene": {
+        "$path": "demo/Scene.server.luau"
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Brightness": 2.4,
+        "ClockTime": 13.6,
+        "Technology": "Voxel",
+        "LightingStyle": "Soft"
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "LPTDemoMarker": {
+        "$className": "Folder"
+      },
+      "LPTV3Marker": {
+        "$className": "Folder"
+      }
+    }
+  }
+}
